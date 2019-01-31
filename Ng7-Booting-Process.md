@@ -27,9 +27,13 @@
 @NgModule({
 
   **declarations: [AppComponent]** , // This array used to register particular component with this module
+
    **imports: [BrowserModule]** ,  // This array used to register other module to achieve the functionally.
+
    **providers: [ ]**, // this array is used to register the service, directives and pipes which is available application wide.
+
   **bootstrap: [AppComponent]**   // this array Kickstart the App Component. and tell the module which component is called now.
+
  })
 
 
