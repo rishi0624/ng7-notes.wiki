@@ -13,7 +13,7 @@
 
 	* platformBrowserDynamic(): This method strat compiler and run the application on the client using the compiler.
         * bootstrapModule(AppModule): This method kickstart the app module.
-[Main.ts File View](https://drive.google.com/file/d/1jHbviJG0pKMraf1VxPoLzBUX3HmmNu1P/view?usp=sharing)
+![](http://logicalstack.com/blog/wp-content/uploads/2019/02/main-ts.png) 
 ### Step 2. : 
 **App Module** : AppModule is the first entry module of our application
 * import BrowserModule module.
@@ -37,7 +37,6 @@
  })
 
 
-
-[appModule.ts file view](https://drive.google.com/open?id=1G6UyDt_y1x6haitc-6OYRnlThFba4OQh)
+![](http://logicalstack.com/blog/wp-content/uploads/2019/02/App-module-ts.png) 
         
 	
